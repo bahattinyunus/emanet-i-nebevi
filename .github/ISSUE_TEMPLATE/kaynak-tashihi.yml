@@ -1,0 +1,42 @@
+name: "Kaynak Tashihi / Hata Bildirimi"
+description: "Bir hadis numarası, sıhhat etiketi, tercüme, tarih veya kırık bağlantı hatası bildirin."
+title: "[Tashih] "
+labels: ["tashih", "kaynak-dogrulama"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        İlmin emanetine ortak olduğunuz için teşekkür ederiz. Lütfen düzeltme önerinizi **birincil kaynak** ile destekleyiniz.
+  - type: input
+    id: dosya
+    attributes:
+      label: "Dosya Adı ve İlgili Başlık"
+      placeholder: "Örn: 01-veda-hutbesi-ve-emanetler/evrensel-insan-haklari.md — II. Başlık"
+    validations:
+      required: true
+  - type: dropdown
+    id: tur
+    attributes:
+      label: "Hata Türü"
+      options:
+        - "Hadis / Ayet kaynak numarası hatası"
+        - "Sıhhat etiketi / tenkit notu eksikliği"
+        - "Tarih / siyer bilgisi hatası"
+        - "Metin / tercüme / imlâ hatası"
+        - "Kırık bağlantı veya biçimlendirme hatası"
+    validations:
+      required: true
+  - type: textarea
+    id: mevcut
+    attributes:
+      label: "Mevcut İfade"
+      placeholder: "Hatalı olduğunu düşündüğünüz cümleyi veya kaynağı buraya yapıştırın."
+    validations:
+      required: true
+  - type: textarea
+    id: oneri
+    attributes:
+      label: "Önerilen Düzeltme ve Kaynağı"
+      placeholder: "Doğru ifade ve dayandığı birincil kaynak (Kitap, Bâb, No veya Cilt/Sayfa)."
+    validations:
+      required: true

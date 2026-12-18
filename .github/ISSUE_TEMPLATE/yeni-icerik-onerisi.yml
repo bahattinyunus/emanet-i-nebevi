@@ -1,0 +1,36 @@
+name: "Yeni İçerik / Modül Önerisi"
+description: "Külliyata eklenmesini istediğiniz yeni bir konu, rivayet tahlili veya ders notu önerin."
+title: "[İçerik] "
+labels: ["yeni-icerik", "oneri"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Önerinizin deponun kapsamıyla (Siyer, Hadis Usulü, Üsve-i Hasene, Eğitim) uyumlu ve birincil kaynaklara dayalı olması beklenir.
+  - type: dropdown
+    id: modul
+    attributes:
+      label: "İlgili Modül"
+      options:
+        - "01-veda-hutbesi-ve-emanetler"
+        - "02-kronolojik-siyer"
+        - "03-usve-i-hasene-ahlaki"
+        - "04-hadis-usulu-ve-okuma-rehberi"
+        - "05-egitim-ve-ders-notlari"
+        - "Yeni bir ana modül"
+    validations:
+      required: true
+  - type: textarea
+    id: ozet
+    attributes:
+      label: "İçerik Özeti ve Amacı"
+      placeholder: "Önerdiğiniz başlığın kapsamını ve okuyucuya katacağı değeri kısaca açıklayın."
+    validations:
+      required: true
+  - type: textarea
+    id: kaynaklar
+    attributes:
+      label: "Planlanan Temel Kaynaklar"
+      placeholder: "Örn: Buhârî, Müslim, İbn Hişâm, TDV İslâm Ansiklopedisi vb."
+    validations:
+      required: true
