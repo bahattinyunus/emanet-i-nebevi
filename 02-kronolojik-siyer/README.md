@@ -14,6 +14,7 @@ Hz. Muhammed'in (s.a.v.) **63 yıllık** mübarek hayatını; Nübüvvet öncesi
 | **2** | [Mekke Dönemi](02-mekke-donemi.md) | 610–622 | İlk vahiy, Dârülerkam, Habeşistan hicretleri, boykot, Hüzün Yılı, Taif, İsrâ-Mi'râc ve Akabe. |
 | **3** | [Medine Dönemi](03-medine-donemi.md) | 622–632 | Hicret, Mescid-i Nebevî, Suffe, Muâhât, gazveler, Hudeybiye, diplomatik mektuplar, Fetih ve Vefat. |
 | **4** | [Büyük Kronoloji ve Harita Özeti](kronoloji-ve-harita-ozeti.md) | 571–632 | Mermaid akış şemaları, Mekke–Medine karşılaştırması, gazveler/antlaşmalar ve coğrafya özeti. |
+| **5** | [Örnek Sahâbe Portreleri](sahabe-portreleri.md) | 571–632 | Hz. Hatice, Ebû Bekir, Ömer, Ali, Âişe, Mus'ab, Bilâl, Selmân, Ümmü Seleme ve Enes (r.a.). |
 
 ## Öğrenme Hedefleri
 

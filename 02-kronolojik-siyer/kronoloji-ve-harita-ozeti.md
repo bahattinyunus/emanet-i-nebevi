@@ -113,4 +113,4 @@ flowchart TB
 
 ---
 
-> **Gezinme:** [← Medine Dönemi](03-medine-donemi.md) | [Modül Dizini](README.md) | [Üsve-i Hasene Ahlâkı →](../03-usve-i-hasene-ahlaki/README.md)
+> **Gezinme:** [← Medine Dönemi](03-medine-donemi.md) | [Modül Dizini](README.md) | [Örnek Sahâbe Portreleri →](sahabe-portreleri.md)

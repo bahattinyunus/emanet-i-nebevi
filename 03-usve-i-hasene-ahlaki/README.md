@@ -1,5 +1,7 @@
 > **Konum:** [Ana Sayfa](../README.md) › **03 · Üsve-i Hasene Ahlâkı**
 
+![Üsve-i Hasene Ahlâkı](../assets/images/03-usve-i-hasene-banner.jpg)
+
 # 03 · Üsve-i Hasene Ahlâkı (Tematik Örneklik)
 
 > *"O'nun ahlâkı Kur'an'dı."* `[SAHÎH]` — **(Müslim, Salâtü'l-Müsâfirîn, 139)**
@@ -14,6 +16,7 @@ Bu modül, Hz. Peygamber'in (s.a.v.) *"güzel örneklik"* (*üsve-i hasene*, Ahz
 | **2** | [Yönetim, Liderlik ve Strateji](yonetim-ve-strateji.md) | İstişare, liyakat, kamu etiği, kriz yönetimi, hukukun üstünlüğü ve diplomasi ilkeleri. |
 | **3** | [İnsan, Toplum ve Çevre İlişkileri](insan-ve-toplum-iliskileri.md) | Komşuluk, yetim hakkı, farklı inançlara saygı, hayvan/çevre hakları, nezaket ve şemâil. |
 | **4** | [İbadet ve İç Dünya](ibadet-ve-ic-dunya.md) | Zühd, dua, teheccüd, istikamet, *"az ama devamlı"* amel ve merhamet dengesi. |
+| **5** | [İktisat, Ticaret ve Emek Ahlâkı](ekonomi-ve-ticaret-ahlaki.md) | Alın teri, şeffaf ticaret, işçi hakları, Medine Pazarı, karaborsacılık/faiz yasağı ve infak dengesi. |
 
 ## Öğrenme Hedefleri
 

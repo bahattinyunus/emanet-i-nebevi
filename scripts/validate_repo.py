@@ -4,14 +4,18 @@ Emanet-i Nebevî — Depo Doğrulama ve İstatistik Betiği
 
 Kontroller:
 1. Gerekli kök dosyaların varlığı (README.md, CONTRIBUTING.md, LICENSE, CODE_OF_CONDUCT.md).
-2. Dosya ve klasör isimlendirme kuralları (ASCII, küçük harf, tire).
-3. Tüm Markdown dosyalarındaki göreli (relative) iç bağlantıların ve görsel yollarının varlığı.
-4. İçerik dosyalarının ana README.md içinde referans verilmesi (yetim dosya kontrolü).
-5. Külliyat istatistikleri (dosya, satır, kelime ve sıhhat etiketi sayıları).
+2. Tüm Markdown dosyalarının temiz UTF-8 (BOM'suz) kodlamaya sahip olması.
+3. Dosya ve klasör isimlendirme kuralları (ASCII, küçük harf, tire).
+4. Tüm Markdown dosyalarındaki göreli (relative) iç bağlantıların ve görsel yollarının varlığı.
+5. Her içerik dosyasının H1 başlık, konum (breadcrumb) ve gezinme altbilgisi içermesi.
+6. İçerik dosyalarının ana README.md içinde referans verilmesi (yetim dosya kontrolü).
+7. Külliyat istatistikleri (dosya, satır, kelime ve sıhhat etiketi sayıları).
 """
 
 from __future__ import annotations
 
+import argparse
+import json
 import re
 import sys
 from pathlib import Path
@@ -26,7 +30,7 @@ REQUIRED_ROOT_FILES = [
     "CODE_OF_CONDUCT.md",
 ]
 
-IGNORED_DIRS = {".git", ".github", "__pycache__", ".venv", "venv", "node_modules"}
+IGNORED_DIRS = {".git", ".github", "__pycache__", ".venv", "venv", "node_modules", "_site"}
 ALLOWED_UPPER_FILES = {"README.md", "CONTRIBUTING.md", "CODE_OF_CONDUCT.md", "LICENSE", "CHANGELOG.md"}
 
 ASCII_KEBAB_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*(\.[a-z0-9]+)?$")
@@ -49,10 +53,29 @@ def iter_md_files() -> list[Path]:
     return files
 
 
+def is_content_module(md: Path) -> bool:
+    rel = md.relative_to(ROOT).as_posix()
+    if rel in {"README.md", "CONTRIBUTING.md", "CODE_OF_CONDUCT.md", "CHANGELOG.md"}:
+        return False
+    return not rel.endswith("/README.md")
+
+
 def check_required_files(errors: list[str]) -> None:
     for rel in REQUIRED_ROOT_FILES:
         if not (ROOT / rel).is_file():
             errors.append(f"Eksik zorunlu kök dosya: {rel}")
+
+
+def check_utf8_encoding(md_files: list[Path], errors: list[str]) -> None:
+    for md in md_files:
+        raw = md.read_bytes()
+        if raw.startswith((b"\xff\xfe", b"\xfe\xff", b"\xef\xbb\xbf")):
+            errors.append(f"UTF-8 (BOM'suz) olmayan kodlama: {md.relative_to(ROOT)}")
+            continue
+        try:
+            raw.decode("utf-8")
+        except UnicodeDecodeError:
+            errors.append(f"Geçersiz UTF-8 dosya: {md.relative_to(ROOT)}")
 
 
 def check_naming(errors: list[str]) -> None:
@@ -93,16 +116,21 @@ def check_links(md_files: list[Path], errors: list[str]) -> int:
     return total_links
 
 
-def check_readme_coverage(md_files: list[Path], warnings: list[str]) -> None:
+def check_structure_and_coverage(md_files: list[Path], warnings: list[str]) -> None:
     readme_text = (ROOT / "README.md").read_text(encoding="utf-8")
     for md in md_files:
+        if not is_content_module(md):
+            continue
         rel = md.relative_to(ROOT).as_posix()
-        if rel in {"README.md", "CONTRIBUTING.md", "CODE_OF_CONDUCT.md", "CHANGELOG.md"}:
-            continue
-        if rel.endswith("/README.md"):
-            continue
+        text = md.read_text(encoding="utf-8")
         if rel not in readme_text:
             warnings.append(f"Ana README.md içinde doğrudan listelenmeyen içerik dosyası: {rel}")
+        if not re.search(r"^#\s+.+", text, re.MULTILINE):
+            warnings.append(f"H1 başlık (# ...) eksik: {rel}")
+        if "> **Konum:**" not in text:
+            warnings.append(f"Üst konum (breadcrumb) eksik: {rel}")
+        if "> **Gezinme:**" not in text:
+            warnings.append(f"Alt gezinme çubuğu eksik: {rel}")
 
 
 def compute_stats(md_files: list[Path]) -> dict[str, int]:
@@ -117,8 +145,7 @@ def compute_stats(md_files: list[Path]) -> dict[str, int]:
         text = md.read_text(encoding="utf-8")
         total_lines += len(text.splitlines())
         total_words += len(text.split())
-        rel = md.relative_to(ROOT).as_posix()
-        if rel not in {"README.md", "CONTRIBUTING.md", "CODE_OF_CONDUCT.md", "CHANGELOG.md"} and not rel.endswith("/README.md"):
+        if is_content_module(md):
             content_modules += 1
             sahih += len(re.findall(r"\[SAHÎH(?:\s*/[^\]]+)?\]", text))
             hasen += len(re.findall(r"\[HASEN(?:\s*/[^\]]+)?\]", text))
@@ -136,15 +163,25 @@ def compute_stats(md_files: list[Path]) -> dict[str, int]:
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description="Emanet-i Nebevî depo doğrulama betiği")
+    parser.add_argument("--json", action="store_true", help="Raporu JSON olarak yazdır")
+    args = parser.parse_args()
+
     errors: list[str] = []
     warnings: list[str] = []
 
     md_files = iter_md_files()
     check_required_files(errors)
+    check_utf8_encoding(md_files, errors)
     check_naming(errors)
     total_links = check_links(md_files, errors)
-    check_readme_coverage(md_files, warnings)
+    check_structure_and_coverage(md_files, warnings)
     stats = compute_stats(md_files)
+    stats["links_checked"] = total_links
+
+    if args.json:
+        print(json.dumps({"stats": stats, "warnings": warnings, "errors": errors}, ensure_ascii=False, indent=2))
+        return 1 if errors else 0
 
     print("=== Emanet-i Nebevî Depo Doğrulama Raporu ===")
     print(f"Toplam Markdown dosyası : {stats['md_files']}")

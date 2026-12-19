@@ -1,5 +1,7 @@
 > **Konum:** [Ana Sayfa](../README.md) › **04 · Hadis Usulü ve Okuma Rehberi**
 
+![Hadis Usulü ve Okuma Rehberi](../assets/images/04-hadis-usulu-banner.jpg)
+
 # 04 · Hadis Usulü ve Okuma Rehberi
 
 Doğru bilgiye ulaşmak kadar, **bilgiyi doğru yöntemle okumak** da emanetin bir parçasıdır. Bu modül; araştıranlar, okuma grupları ve eğitmenler için **sened/metin tenkidi, temel kaynak haritası ve anlama metodolojisi (*Fıkhü'l-Hadîs*)** temellerini sunar.
@@ -11,6 +13,7 @@ Doğru bilgiye ulaşmak kadar, **bilgiyi doğru yöntemle okumak** da emanetin b
 | **1** | [Hadis Sıhhat Kriterleri](sihhat-kriterleri.md) | Sened ve metin, beş sıhhat şartı, Sahîh–Hasen–Zayıf–Mevzu ayrımı ve değerlendirme akış şeması. |
 | **2** | [Temel Kaynak Haritası](temel-kaynak-haritasi.md) | Kütüb-i Sitte, Muvatta, Müsned, klasik siyer, şemâil ve çağdaş başvuru kaynakları. |
 | **3** | [Anlama ve Yorumlama İlkeleri](anlama-ve-yorumlama.md) | Kur'an bütünlüğü, *esbâbü'l-vürûd*, *makâsıd–vesâil* ayrımı ve bağlam merkezli okuma. |
+| **4** | [Meşhur Zayıf ve Mevzu Rivayetler](meshur-zayif-ve-mevzu-rivayetler.md) | Halk arasında yaygın uydurma/zayıf sözler, sahîh asılları ve 4 adımlı teyit rehberi. |
 
 ## Öğrenme Hedefleri
 

@@ -81,4 +81,4 @@ Hz. Âişe (r.a.), *"Resûlullah (s.a.v.) her hâlinde Allah'ı zikrederdi"* (*M
 
 ---
 
-> **Gezinme:** [← İnsan ve Toplum İlişkileri](insan-ve-toplum-iliskileri.md) | [Modül Dizini](README.md) | [Sıhhat Kriterleri →](../04-hadis-usulu-ve-okuma-rehberi/sihhat-kriterleri.md)
+> **Gezinme:** [← İnsan ve Toplum İlişkileri](insan-ve-toplum-iliskileri.md) | [Modül Dizini](README.md) | [İktisat, Ticaret ve Emek →](ekonomi-ve-ticaret-ahlaki.md)

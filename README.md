@@ -4,7 +4,7 @@
 
 [![Depo Doğrulama](https://github.com/bahattinyunus/emanet-i-nebevi/actions/workflows/validate-repo.yml/badge.svg)](https://github.com/bahattinyunus/emanet-i-nebevi/actions/workflows/validate-repo.yml)
 [![Lisans: CC BY-SA 4.0](https://img.shields.io/badge/Lisans-CC%20BY--SA%204.0-0B2B26.svg)](LICENSE)
-[![Modüller](https://img.shields.io/badge/İçerik-5%20Ana%20Modül%20%7C%2018%20Dosya-D4AF37.svg)](#depo-yapısı-ve-içerik-haritası)
+[![Modüller](https://img.shields.io/badge/İçerik-5%20Ana%20Modül%20%7C%2022%20Dosya-D4AF37.svg)](#depo-yapısı-ve-içerik-haritası)
 [![Müfredat](https://img.shields.io/badge/Müfredat-40%20Haftalık%20Plan-0F1C2E.svg)](05-egitim-ve-ders-notlari/40-haftalik-siyer-plani.md)
 [![Dil](https://img.shields.io/badge/Dil-Türkçe-2E7D32.svg)](#)
 
@@ -79,20 +79,24 @@ flowchart LR
 | ↳ [02-mekke-donemi.md](02-kronolojik-siyer/02-mekke-donemi.md) | İlk vahiy, davet aşamaları, Habeşistan, boykot, Hüzün Yılı, Taif, İsrâ-Mi'râc ve Akabe. |
 | ↳ [03-medine-donemi.md](02-kronolojik-siyer/03-medine-donemi.md) | Hicret, Medine Vesikası, gazveler, Hudeybiye, diplomatik mektuplar, Fetih ve Vefat. |
 | ↳ [kronoloji-ve-harita-ozeti.md](02-kronolojik-siyer/kronoloji-ve-harita-ozeti.md) | 571–632 Mermaid akış şemaları, Mekke–Medine karşılaştırması, gazveler ve coğrafya özeti. |
+| ↳ [sahabe-portreleri.md](02-kronolojik-siyer/sahabe-portreleri.md) | Siyerde iz bırakan 10 örnek sahâbînin kaynaklı portresi ve temel dersleri. |
 | **[03-usve-i-hasene-ahlaki/](03-usve-i-hasene-ahlaki/README.md)** | "Her hâliyle örnek insan" tematik modülleri. |
 | ↳ [aile-ve-ev-hayati.md](03-usve-i-hasene-ahlaki/aile-ve-ev-hayati.md) | Eşlerine, çocuklarına, torunlarına ve gençlere yaklaşımı. |
 | ↳ [yonetim-ve-strateji.md](03-usve-i-hasene-ahlaki/yonetim-ve-strateji.md) | İstişare, liyakat, diplomatik mektuplar ve kriz yönetimi. |
 | ↳ [insan-ve-toplum-iliskileri.md](03-usve-i-hasene-ahlaki/insan-ve-toplum-iliskileri.md) | Komşuluk, hayvan/çevre hakları, toplumsal nezaket ve şemâil. |
 | ↳ [ibadet-ve-ic-dunya.md](03-usve-i-hasene-ahlaki/ibadet-ve-ic-dunya.md) | Zühd, dua, teheccüd, istikamet ve merhamet dengesi. |
+| ↳ [ekonomi-ve-ticaret-ahlaki.md](03-usve-i-hasene-ahlaki/ekonomi-ve-ticaret-ahlaki.md) | Alın teri, şeffaf ticaret, işçi hakları, Medine Pazarı, karaborsacılık/faiz yasağı ve infak. |
 | **[04-hadis-usulu-ve-okuma-rehberi/](04-hadis-usulu-ve-okuma-rehberi/README.md)** | Araştıran ve öğretenler için temel metodoloji. |
 | ↳ [sihhat-kriterleri.md](04-hadis-usulu-ve-okuma-rehberi/sihhat-kriterleri.md) | Sahih, Hasen, Zayıf ve Mevzu ayrımı; sened/metin tenkidi ve akış şeması. |
 | ↳ [temel-kaynak-haritasi.md](04-hadis-usulu-ve-okuma-rehberi/temel-kaynak-haritasi.md) | Kütüb-i Sitte, Muvatta, Müsned, klasik siyer, şemâil ve çağdaş kaynaklar. |
 | ↳ [anlama-ve-yorumlama.md](04-hadis-usulu-ve-okuma-rehberi/anlama-ve-yorumlama.md) | Esbâbü'l-vürûd, bütünlük, makâsıd-vesâil ve bağlam okuma ilkeleri. |
+| ↳ [meshur-zayif-ve-mevzu-rivayetler.md](04-hadis-usulu-ve-okuma-rehberi/meshur-zayif-ve-mevzu-rivayetler.md) | Halk arasında yaygın zayıf/mevzu sözler, sahîh asılları ve 4 adımlı teyit rehberi. |
 | **[05-egitim-ve-ders-notlari/](05-egitim-ve-ders-notlari/README.md)** | Kendi kendine öğrenenler ve eğitmenler için hazır kaynaklar. |
 | ↳ [40-haftalik-siyer-plani.md](05-egitim-ve-ders-notlari/40-haftalik-siyer-plani.md) | Dört dönemlik, 40 haftalık kapsamlı Siyer ve Hadis okuma/ders programı. |
 | ↳ [temel-kavramlar-sozlugu.md](05-egitim-ve-ders-notlari/temel-kavramlar-sozlugu.md) | Siyer ve Hadis Usulü temel kavramlar sözlüğü. |
 | ↳ [kaynakca-ve-okuma-listesi.md](05-egitim-ve-ders-notlari/kaynakca-ve-okuma-listesi.md) | Başlangıç/orta/ileri seviye kitap önerileri ve güvenilir dijital doğrulama araçları. |
 | ↳ [soru-ve-degerlendirme-bankasi.md](05-egitim-ve-ders-notlari/soru-ve-degerlendirme-bankasi.md) | 4 dönemlik, gizli cevap anahtarlı test ve açık uçlu müzakere soru bankası. |
+| ↳ [ders-sunum-sablonu.md](05-egitim-ve-ders-notlari/ders-sunum-sablonu.md) | 75 dakikalık okuma grubu oturum akışı, kontrol listesi ve kopyalanabilir haftalık şablon. |
 | **Proje & Yönetim Dosyaları** | [CONTRIBUTING.md](CONTRIBUTING.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) · [CHANGELOG.md](CHANGELOG.md) · [LICENSE](LICENSE) |
 
 ---
@@ -113,14 +117,19 @@ emanet-i-nebevi/
 │   │   └── yeni-icerik-onerisi.yml
 │   ├── pull_request_template.md
 │   └── workflows/
-│       └── validate-repo.yml
+│       ├── validate-repo.yml
+│       └── deploy-pages.yml
 ├── assets/
 │   └── images/
 │       ├── hero-banner.jpg
 │       ├── 01-veda-hutbesi-banner.jpg
-│       └── 02-kronolojik-siyer-banner.jpg
+│       ├── 02-kronolojik-siyer-banner.jpg
+│       ├── 03-usve-i-hasene-banner.jpg
+│       ├── 04-hadis-usulu-banner.jpg
+│       └── 05-egitim-ders-banner.jpg
 ├── scripts/
-│   └── validate_repo.py
+│   ├── validate_repo.py
+│   └── build_site.py
 ├── 01-veda-hutbesi-ve-emanetler/
 │   ├── README.md
 │   ├── sekaleyn-ve-kuran-sunnet.md
@@ -131,24 +140,28 @@ emanet-i-nebevi/
 │   ├── 01-nubuvvet-oncesi.md
 │   ├── 02-mekke-donemi.md
 │   ├── 03-medine-donemi.md
-│   └── kronoloji-ve-harita-ozeti.md
+│   ├── kronoloji-ve-harita-ozeti.md
+│   └── sahabe-portreleri.md
 ├── 03-usve-i-hasene-ahlaki/
 │   ├── README.md
 │   ├── aile-ve-ev-hayati.md
 │   ├── yonetim-ve-strateji.md
 │   ├── insan-ve-toplum-iliskileri.md
-│   └── ibadet-ve-ic-dunya.md
+│   ├── ibadet-ve-ic-dunya.md
+│   └── ekonomi-ve-ticaret-ahlaki.md
 ├── 04-hadis-usulu-ve-okuma-rehberi/
 │   ├── README.md
 │   ├── sihhat-kriterleri.md
 │   ├── temel-kaynak-haritasi.md
-│   └── anlama-ve-yorumlama.md
+│   ├── anlama-ve-yorumlama.md
+│   └── meshur-zayif-ve-mevzu-rivayetler.md
 └── 05-egitim-ve-ders-notlari/
     ├── README.md
     ├── 40-haftalik-siyer-plani.md
     ├── temel-kavramlar-sozlugu.md
     ├── kaynakca-ve-okuma-listesi.md
-    └── soru-ve-degerlendirme-bankasi.md
+    ├── soru-ve-degerlendirme-bankasi.md
+    └── ders-sunum-sablonu.md
 ```
 
 ---
@@ -163,10 +176,11 @@ Bu depoda yer alan her bilgi ve rivayet aşağıdaki sıkı kriterlere tabidir *
   * `[HASEN]` — Kabul edilebilir ve delil teşkil eden rivayetler.
   * `[İHTİLAFLI / ZAYIF]` — Tarihi siyer kaynaklarında yer alıp senedi tenkide uğrayan rivayetler (yalnızca açıklayıcı not ile).
 * **Saygı ve Üslup:** Akademik titizlik ile hürmet dili (*ta'zim*) bir arada korunur.
-* **Otomatik Doğrulama (CI):** Depodaki tüm iç bağlantılar, görsel yolları ve dosya isimlendirme kuralları GitHub Actions ile her değişiklikte denetlenir. Yerelde çalıştırmak için:
+* **Otomatik Doğrulama (CI) ve Dijital Külliyat Sitesi:** Depodaki tüm iç bağlantılar, UTF-8 kodlaması, görsel yolları ve dosya isimlendirme kuralları GitHub Actions ile her değişiklikte denetlenir. Ayrıca depoyu tam metin aramalı, koyu/açık temalı statik bir web okuma portalına dönüştürebilirsiniz:
 
 ```bash
-python scripts/validate_repo.py
+python scripts/validate_repo.py   # Bağlantı, kodlama ve standart kontrolü
+python scripts/build_site.py      # _site/ altında dijital külliyat web sitesini üretir
 ```
 
 ---

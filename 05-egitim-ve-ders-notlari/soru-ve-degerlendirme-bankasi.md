@@ -254,4 +254,4 @@ Okuma halkalarında veya yazılı değerlendirmelerde kullanabileceğiniz 8 teme
 
 ---
 
-> **Gezinme:** [← Kaynakça ve Okuma Listesi](kaynakca-ve-okuma-listesi.md) | [Modül Dizini](README.md) | [Ana Sayfa →](../README.md)
+> **Gezinme:** [← Kaynakça ve Okuma Listesi](kaynakca-ve-okuma-listesi.md) | [Modül Dizini](README.md) | [Ders ve Oturum Şablonu →](ders-sunum-sablonu.md)

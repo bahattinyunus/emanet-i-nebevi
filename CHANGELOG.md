@@ -2,6 +2,22 @@
 
 Bu dosyada **Emanet-i Nebevî** külliyatındaki tüm önemli içerik, görsel ve altyapı güncellemeleri kaydedilir.
 
+## [1.2.0] - 2026-12-19
+
+### Görsel Setinin Tamamlanması
+* Kalan 3 modül için aynı tezhip/atmosferik paletle özgün 16:9 banner görselleri eklendi: `03-usve-i-hasene-banner.jpg`, `04-hadis-usulu-banner.jpg`, `05-egitim-ders-banner.jpg`.
+
+### Eklenen İlmî Modüller
+* **Örnek Sahâbe Portreleri:** `02-kronolojik-siyer/sahabe-portreleri.md` — 10 örnek sahâbînin kaynaklı portreleri ve temel dersleri.
+* **İktisat, Ticaret ve Emek Ahlâkı:** `03-usve-i-hasene-ahlaki/ekonomi-ve-ticaret-ahlaki.md` — Alın teri, şeffaf ticaret, işçi hakları, Medine Pazarı ve infak dengesi.
+* **Meşhur Zayıf ve Mevzu Rivayetler:** `04-hadis-usulu-ve-okuma-rehberi/meshur-zayif-ve-mevzu-rivayetler.md` — Halk arasında yaygın uydurma/zayıf sözler, sahîh asılları ve 4 adımlı teyit rehberi.
+* **Ders ve Oturum Şablonu:** `05-egitim-ve-ders-notlari/ders-sunum-sablonu.md` — 75 dakikalık okuma grubu akışı ve kopyalanabilir haftalık not şablonu.
+
+### Web Okuma Portalı ve Otomasyon
+* `scripts/build_site.py` — Tam metin aramalı, koyu/açık temalı, mobil uyumlu, Mermaid ve sıhhat rozeti destekli sıfır bağımlılıklı statik web külliyatı üreticisi.
+* `.github/workflows/deploy-pages.yml` — GitHub Pages otomatik derleme ve yayın iş akışı.
+* `scripts/validate_repo.py` — UTF-8 (BOM'suz) kodlama kontrolü, H1/breadcrumb/gezinme denetimi ve `--json` rapor desteği eklendi.
+
 ## [1.1.0] - 2026-12-18
 
 ### Eklenen İçerikler

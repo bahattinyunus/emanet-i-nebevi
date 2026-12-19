@@ -16,6 +16,7 @@ __pycache__/
 venv/
 
 # Temporary / Build
+_site/
 *.tmp
 *.bak
 *.log

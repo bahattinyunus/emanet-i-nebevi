@@ -89,4 +89,4 @@ Bazı kelimeler asırlar içinde Hz. Peygamber (s.a.v.) dönemindeki anlamından
 
 ---
 
-> **Gezinme:** [← Temel Kaynak Haritası](temel-kaynak-haritasi.md) | [Modül Dizini](README.md) | [40 Haftalık Siyer Planı →](../05-egitim-ve-ders-notlari/40-haftalik-siyer-plani.md)
+> **Gezinme:** [← Temel Kaynak Haritası](temel-kaynak-haritasi.md) | [Modül Dizini](README.md) | [Meşhur Zayıf ve Mevzu Rivayetler →](meshur-zayif-ve-mevzu-rivayetler.md)
