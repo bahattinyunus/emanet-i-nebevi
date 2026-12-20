@@ -14,6 +14,7 @@ Doğru bilgiye ulaşmak kadar, **bilgiyi doğru yöntemle okumak** da emanetin b
 | **2** | [Temel Kaynak Haritası](temel-kaynak-haritasi.md) | Kütüb-i Sitte, Muvatta, Müsned, klasik siyer, şemâil ve çağdaş başvuru kaynakları. |
 | **3** | [Anlama ve Yorumlama İlkeleri](anlama-ve-yorumlama.md) | Kur'an bütünlüğü, *esbâbü'l-vürûd*, *makâsıd–vesâil* ayrımı ve bağlam merkezli okuma. |
 | **4** | [Meşhur Zayıf ve Mevzu Rivayetler](meshur-zayif-ve-mevzu-rivayetler.md) | Halk arasında yaygın uydurma/zayıf sözler, sahîh asılları ve 4 adımlı teyit rehberi. |
+| **5** | [Kırk Hadis Seçkisi](kirk-hadis-seckisi.md) | Tamamı `[SAHÎH]` ve `[HASEN]` kaynaklı, 4 tematik bölümde derlenmiş 40 temel hadis. |
 
 ## Öğrenme Hedefleri
 

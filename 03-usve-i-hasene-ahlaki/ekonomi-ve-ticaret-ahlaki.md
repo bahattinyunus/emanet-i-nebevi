@@ -80,4 +80,4 @@ Kudsî bir hadiste ise emeğin gaspı en ağır biçimde uyarılır:
 
 ---
 
-> **Gezinme:** [← İbadet ve İç Dünya](ibadet-ve-ic-dunya.md) | [Modül Dizini](README.md) | [Hadis Sıhhat Kriterleri →](../04-hadis-usulu-ve-okuma-rehberi/sihhat-kriterleri.md)
+> **Gezinme:** [← İbadet ve İç Dünya](ibadet-ve-ic-dunya.md) | [Modül Dizini](README.md) | [Şemâil ve Günlük Hayat →](semail-ve-gunluk-hayat.md)

@@ -2,6 +2,17 @@
 
 Bu dosyada **Emanet-i Nebevî** külliyatındaki tüm önemli içerik, görsel ve altyapı güncellemeleri kaydedilir.
 
+## [1.3.0] - 2026-12-19
+
+### Büyük İçerik Genişlemesi (4 Yeni Kapsamlı Modül)
+* **Diplomatik Mektuplar ve Antlaşmalar:** `01-veda-hutbesi-ve-emanetler/diplomatik-mektuplar-ve-antlasmalar.md` — Hudeybiye Antlaşması maddeleri, 8 hükümdara davet mektubu (Herakleios tam metni dâhil) ve Necran Emanname'si.
+* **Şemâil-i Şerîf ve Günlük Hayat:** `03-usve-i-hasene-ahlaki/semail-ve-gunluk-hayat.md` — Hilye-i Şerîf, konuşma/dinleme nezaketi, tebessüm ve mizah, temizlik, giyim ve sofra adabı.
+* **Nebevî Dualar ve Zikirler:** `03-usve-i-hasene-ahlaki/nebevi-dualar-ve-zikirler.md` — Sahîh kaynaklı *cevâmiu'l-kelim* dualar, *Seyyidü'l-İstiğfâr*, sığınma ve şükür duaları.
+* **Kırk Hadis Seçkisi:** `04-hadis-usulu-ve-okuma-rehberi/kirk-hadis-seckisi.md` — Tamamı `[SAHÎH]` ve `[HASEN]` kaynaklı, 4 tematik bölümde derlenmiş 40 temel hadis.
+
+### Amiral Gemisi README.md
+* Ana `README.md` kapsamlı biçimde genişletildi: görsel modül vitrini, 10 temel Nebevî ilke özeti, 3 okuyucu profili rehberi, külliyat istatistikleri, sıhhat metodolojisi tablosu, GitHub Pages rehberi ve Sık Sorulan Sorular (SSS) bölümü eklendi.
+
 ## [1.2.0] - 2026-12-19
 
 ### Görsel Setinin Tamamlanması

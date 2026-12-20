@@ -103,4 +103,4 @@ Muhammed Hamidullah'ın 47 maddelik numaralandırmasına göre metin iki temel b
 
 ---
 
-> **Gezinme:** [← Veda Hutbesi ve İnsan Hakları](evrensel-insan-haklari.md) | [Modül Dizini](README.md) | [Nübüvvet Öncesi →](../02-kronolojik-siyer/01-nubuvvet-oncesi.md)
+> **Gezinme:** [← Veda Hutbesi ve İnsan Hakları](evrensel-insan-haklari.md) | [Modül Dizini](README.md) | [Diplomatik Mektuplar →](diplomatik-mektuplar-ve-antlasmalar.md)

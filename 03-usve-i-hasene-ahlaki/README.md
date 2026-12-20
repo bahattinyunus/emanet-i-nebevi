@@ -17,6 +17,8 @@ Bu modül, Hz. Peygamber'in (s.a.v.) *"güzel örneklik"* (*üsve-i hasene*, Ahz
 | **3** | [İnsan, Toplum ve Çevre İlişkileri](insan-ve-toplum-iliskileri.md) | Komşuluk, yetim hakkı, farklı inançlara saygı, hayvan/çevre hakları, nezaket ve şemâil. |
 | **4** | [İbadet ve İç Dünya](ibadet-ve-ic-dunya.md) | Zühd, dua, teheccüd, istikamet, *"az ama devamlı"* amel ve merhamet dengesi. |
 | **5** | [İktisat, Ticaret ve Emek Ahlâkı](ekonomi-ve-ticaret-ahlaki.md) | Alın teri, şeffaf ticaret, işçi hakları, Medine Pazarı, karaborsacılık/faiz yasağı ve infak dengesi. |
+| **6** | [Şemâil-i Şerîf ve Günlük Hayat](semail-ve-gunluk-hayat.md) | Hilye-i Şerîf, konuşma/dinleme nezaketi, tebessüm ve mizahı, temizlik, giyim ve sofra adabı. |
+| **7** | [Nebevî Dualar ve Zikirler](nebevi-dualar-ve-zikirler.md) | Sahîh kaynaklı *cevâmiu'l-kelim* dualar, *Seyyidü'l-İstiğfâr*, sığınma ve şükür duaları. |
 
 ## Öğrenme Hedefleri
 

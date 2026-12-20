@@ -37,6 +37,7 @@ NAV_SECTIONS = [
             ("Sekaleyn ve Kur'an-Sünnet", "01-veda-hutbesi-ve-emanetler/sekaleyn-ve-kuran-sunnet.md"),
             ("Veda Hutbesi ve İnsan Hakları", "01-veda-hutbesi-ve-emanetler/evrensel-insan-haklari.md"),
             ("Medine Vesikası (Sahîfe)", "01-veda-hutbesi-ve-emanetler/medine-vesikasi.md"),
+            ("Diplomatik Mektuplar", "01-veda-hutbesi-ve-emanetler/diplomatik-mektuplar-ve-antlasmalar.md"),
         ],
     },
     {
@@ -59,6 +60,8 @@ NAV_SECTIONS = [
             ("İnsan, Toplum ve Çevre", "03-usve-i-hasene-ahlaki/insan-ve-toplum-iliskileri.md"),
             ("İbadet ve İç Dünya", "03-usve-i-hasene-ahlaki/ibadet-ve-ic-dunya.md"),
             ("İktisat, Ticaret ve Emek", "03-usve-i-hasene-ahlaki/ekonomi-ve-ticaret-ahlaki.md"),
+            ("Şemâil ve Günlük Hayat", "03-usve-i-hasene-ahlaki/semail-ve-gunluk-hayat.md"),
+            ("Nebevî Dualar ve Zikirler", "03-usve-i-hasene-ahlaki/nebevi-dualar-ve-zikirler.md"),
         ],
     },
     {
@@ -69,6 +72,7 @@ NAV_SECTIONS = [
             ("Temel Kaynak Haritası", "04-hadis-usulu-ve-okuma-rehberi/temel-kaynak-haritasi.md"),
             ("Anlama ve Yorumlama", "04-hadis-usulu-ve-okuma-rehberi/anlama-ve-yorumlama.md"),
             ("Meşhur Zayıf ve Mevzu Rivayetler", "04-hadis-usulu-ve-okuma-rehberi/meshur-zayif-ve-mevzu-rivayetler.md"),
+            ("Kırk Hadis Seçkisi", "04-hadis-usulu-ve-okuma-rehberi/kirk-hadis-seckisi.md"),
         ],
     },
     {

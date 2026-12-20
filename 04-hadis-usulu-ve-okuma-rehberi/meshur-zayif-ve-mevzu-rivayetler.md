@@ -73,4 +73,4 @@ Sosyal medyada veya bir kitapta *"Hadis-i Şerîf"* başlığıyla bir söz gör
 
 ---
 
-> **Gezinme:** [← Anlama ve Yorumlama İlkeleri](anlama-ve-yorumlama.md) | [Modül Dizini](README.md) | [40 Haftalık Siyer Planı →](../05-egitim-ve-ders-notlari/40-haftalik-siyer-plani.md)
+> **Gezinme:** [← Anlama ve Yorumlama İlkeleri](anlama-ve-yorumlama.md) | [Modül Dizini](README.md) | [Kırk Hadis Seçkisi →](kirk-hadis-seckisi.md)

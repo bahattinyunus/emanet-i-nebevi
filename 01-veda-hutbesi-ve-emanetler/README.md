@@ -13,6 +13,7 @@ Bu modül, Hz. Muhammed'in (s.a.v.) ümmete ve tüm insanlığa bıraktığı **
 | **1** | [Sekaleyn ve Kur'an-Sünnet Analizi](sekaleyn-ve-kuran-sunnet.md) | *"Kitabullah ve Sünnet"* ile *"Kitabullah ve itretim/Ehl-i Beytim"* rivayetlerinin sened, metin ve bütünlük tahlili. |
 | **2** | [Veda Hutbesi ve Evrensel İnsan Hakları](evrensel-insan-haklari.md) | Veda Hutbesi'nin oluşumu, sekiz evrensel insan hakları ilkesi, günümüzle karşılaştırma ve tebliğ sorumluluğu. |
 | **3** | [Medine Vesikası (Sahîfe)](medine-vesikasi.md) | Hicrî 1. yılda kaleme alınan yazılı anayasal sözleşme, altı temel ilke, kaynak/sıhhat notu ve Veda Hutbesi karşılaştırması. |
+| **4** | [Diplomatik Mektuplar ve Antlaşmalar](diplomatik-mektuplar-ve-antlasmalar.md) | Hudeybiye Antlaşması, 8 hükümdara davet mektubu (Herakleios, Kisrâ, Mukavkıs, Necâşî vb.) ve Necran Emanname'si. |
 
 ## Öğrenme Hedefleri
 
