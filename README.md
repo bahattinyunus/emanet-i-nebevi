@@ -334,3 +334,10 @@ Evet. İçerikler [CC BY-SA 4.0](LICENSE) lisansı altındadır; kaynak/atıf g�
 
 > *"Allah, bizden bir söz işitip de onu olduğu gibi başkasına ulaştıran kimsenin yüzünü ağartsın. Nice kendisine ilim ulaştırılan kişi vardır ki, onu işiten kimseden daha iyi kavrar."* `[SAHÎH / HASEN-SAHÎH]`  
 > — **(Tirmizî, İlim, 7; Ebû Dâvûd, İlim, 10)**
+
+---
+
+<p align="center">
+  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
+  <sub>— Bediüzzaman Said Nursî</sub>
+</p>
