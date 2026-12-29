@@ -2,9 +2,6 @@
 
 # Emanet-i Nebevî: Siyer, Hadis ve Üsve-i Hasene Külliyatı
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 [![Depo Doğrulama](https://github.com/bahattinyunus/emanet-i-nebevi/actions/workflows/validate-repo.yml/badge.svg)](https://github.com/bahattinyunus/emanet-i-nebevi/actions/workflows/validate-repo.yml)
 [![Lisans: CC BY-SA 4.0](https://img.shields.io/badge/Lisans-CC%20BY--SA%204.0-0B2B26.svg)](LICENSE)
 [![Modüller](https://img.shields.io/badge/İçerik-5%20Ana%20Modül%20%7C%2026%20Dosya-D4AF37.svg)](#depo-yapısı-ve-içerik-haritası)
